@@ -75,7 +75,7 @@
       },
       "properties": {
         "id": "bastan_milieu",
-        "nom": "Lac de Bastan du Milieu",
+        "nom": "Lac du Milieu",
         "cluster": "Bastan",
         "altitude": 2213,
         "superficie_ha": 4.8,
@@ -125,8 +125,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.21036,
-          42.85103
+          0.21309,
+          42.84799
         ]
       },
       "properties": {

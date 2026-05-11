@@ -113,7 +113,7 @@ const LACS = [
   },
   {
     id: "bastan_milieu",
-    nom: "Lac de Bastan du Milieu",
+    nom: "Lac du Milieu",
     cluster: "Bastan",
     coord: [42.85191, 0.20781],
     altitude: 2213,
@@ -151,7 +151,7 @@ const LACS = [
     id: "laquet_milieu_inf",
     nom: "Laquet du Milieu inférieur",
     cluster: "Bastan",
-    coord: [42.85103, 0.21036],
+    coord: [42.84799, 0.21309],
     altitude: 2180,
     superficie_ha: null,
     superficie_source: "Estimation IGN < 0,5 ha",
